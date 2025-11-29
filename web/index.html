@@ -1,0 +1,37 @@
+<!-- web/index.html -->
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>MedLink-Chain — Dashboard & Chatbot</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header><h1>MedLink-Chain</h1></header>
+
+    <main>
+      <section class="left">
+        <h2>Inventory</h2>
+        <div id="inventory-list">Loading inventory...</div>
+      </section>
+
+      <section class="right">
+        <h2>Smart Chatbot</h2>
+        <div id="chatbox">
+          <div id="messages"></div>
+          <div id="inputArea">
+            <input id="msg" placeholder="Ask about stock, e.g. 'Dolo 650' or 'how many items in stock?'" />
+            <button id="sendBtn">Send</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>Local dev — Backend expected at http://127.0.0.1:8000</footer>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>
